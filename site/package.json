@@ -65,7 +65,7 @@
     "mermaid": "^11.16.1",
     "nuxt": "^4.6.2",
     "nuxt-swiper": "^2.0.2",
-    "parse5": "8.0.1",
+    "parse5": "8.1.1",
     "postcss": "8.5.29",
     "postcss-value-parser": "4.2.0",
     "reka-ui": "2.9.10",
